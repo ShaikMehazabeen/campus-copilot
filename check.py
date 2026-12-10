@@ -1,0 +1,1 @@
+print("Campus Copilot is starting!")
